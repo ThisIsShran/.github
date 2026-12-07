@@ -11,4 +11,4 @@ Grab them from each repo's **Releases** page. They aren't code-signed, so Window
 
 **Only download from this page.** If someone sends you a "fixed" or "updated" version anywhere else, don't run it.
 
-Come hang out: [YouTube](https://www.youtube.com/@ThisIsShran) and [Twitch](https://twitch.tv/HeyyyCowboy).
+Come hang out: [YouTube](https://www.youtube.com/@ThisIsShran) and [Twitch](https://twitch.tv/ThisIsShran).
